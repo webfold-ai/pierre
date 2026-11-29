@@ -12,3 +12,14 @@ STATUS: ONLINE
 OPEN SOURCE PROJECTS:
  - [Diffs](https://diffs.com)
  - [Trees](https://trees.software)
+
+~~~
+
+FORK NOTICE
+
+This repository is a fork of https://github.com/pierrecomputer/pierre (Pierre Computer Company open source: Diffs and Trees). The text above is the upstream README, unchanged.
+
+ - UPSTREAM: pierrecomputer/pierre
+ - LICENCE: Apache-2.0, as upstream (see LICENSE.md)
+ - WHAT DIFFERS: nothing except this notice. On 2026-11-29 this fork had no commits of its own and was one commit behind upstream main.
+ - PROBLEMS: report them to the upstream project.
