@@ -9,3 +9,13 @@ To report a security issue, please email
 in the subject line.
 
 We'll endeavor to respond quickly and keep you updated throughout the process.
+
+## Webfold's fork
+
+This repository is Webfold's fork of `pierrecomputer/pierre`. Reports about the fork go
+to security@webfold.ai, the disclosure address on the trust page; the upstream
+address above remains for upstream Pierre.
+
+## Contact
+
+Security: security@webfold.ai. Privacy requests: privacy@webfold.ai.
